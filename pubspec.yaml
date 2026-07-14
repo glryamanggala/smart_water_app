@@ -1,0 +1,59 @@
+name: smart_water_app
+description: Smart Water System App
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  package_info_plus: 8.1.0
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.0
+  flutter_dotenv: ^5.1.0
+  supabase_flutter: ^2.12.4
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+
+  # Location & Maps
+  geolocator: ^11.1.0
+  latlong2: ^0.9.1
+  flutter_map: ^6.2.1
+
+  # QR Code (Display & Scan)
+  qr_flutter: ^4.1.0           # Untuk menampilkan QR Code
+  mobile_scanner: ^5.2.3       # Untuk scan QR Code (Petugas)
+
+  # JSON
+  json_annotation: ^4.8.1
+  json_serializable: ^6.7.1
+
+  # Other
+  flutter_secure_storage: ^9.0.0
+  http: ^1.1.0
+  connectivity_plus: ^5.0.0
+  webview_flutter: ^4.4.2
+  dio: ^5.3.1
+  midtrans_sdk: ^1.2.0
+  universal_html: ^2.2.4
+
+  # ✅ PDF Generation (pindahkan ke sini)
+  pdf: ^3.10.7
+  printing: ^5.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.0
+  
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
